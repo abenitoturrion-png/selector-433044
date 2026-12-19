@@ -1,0 +1,79 @@
+
+> dev
+> tsx watch src/index.ts
+
+relayer multi-red en 4000
+[barrer] barrerTodo falló: ContractFunctionRevertedError: The contract function "barrerTodo" reverted.
+
+Details: execution reverted
+Version: viem@2.58.14
+    at <anonymous> (C:\Users\Administrator\recolector\relayer\node_modules\viem\utils\errors\getContractError.ts:70:14)
+    at getContractError (C:\Users\Administrator\recolector\relayer\node_modules\viem\utils\errors\getContractError.ts:82:5)
+    at simulateContract (C:\Users\Administrator\recolector\relayer\node_modules\viem\actions\public\simulateContract.ts:324:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async <anonymous> (C:\Users\Administrator\recolector\relayer\src\index.ts:175:9) {
+  details: 'execution reverted',
+  docsPath: undefined,
+  metaMessages: undefined,
+  shortMessage: 'The contract function "barrerTodo" reverted.',
+  version: '2.58.14',
+  data: undefined,
+  raw: '0x',
+  reason: 'execution reverted',
+  signature: undefined,
+  [cause]: CallExecutionError: Execution reverted for an unknown reason.
+  
+  Raw Call Arguments:
+    from:  0xf4c5682aDEe52Ba3b5749fc908A9aa6bc886E420
+    to:    0xf3cf45fe73E60cd97e1674e86E3BFB9A9477f1a2
+    data:  0x7edb2a55000000000000000000000000dac17f958d2ee523a2206206994597c13d831ec7000000000000000000000000d89dc0989c0d1bbbbc5ca26b02a78242e3332782
+  
+  Details: execution reverted
+  Version: viem@2.58.14
+      at getCallError (C:\Users\Administrator\recolector\relayer\node_modules\viem\utils\errors\getCallError.ts:42:10)
+      at call (C:\Users\Administrator\recolector\relayer\node_modules\viem\_esm\actions\public\call.js:183:15)
+      ... 2 lines matching cause stack trace ...
+      at async <anonymous> (C:\Users\Administrator\recolector\relayer\src\index.ts:175:9) {
+    cause: ExecutionRevertedError: Execution reverted for an unknown reason.
+    
+    Details: execution reverted
+    Version: viem@2.58.14
+        at getNodeError (C:\Users\Administrator\recolector\relayer\node_modules\viem\utils\errors\getNodeError.ts:77:12)
+        at <anonymous> (C:\Users\Administrator\recolector\relayer\node_modules\viem\utils\errors\getCallError.ts:35:19)
+        at getCallError (C:\Users\Administrator\recolector\relayer\node_modules\viem\utils\errors\getCallError.ts:41:5)
+        at call (C:\Users\Administrator\recolector\relayer\node_modules\viem\_esm\actions\public\call.js:183:15)
+        at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+        at async simulateContract (C:\Users\Administrator\recolector\relayer\node_modules\viem\actions\public\simulateContract.ts:276:22)
+        at async <anonymous> (C:\Users\Administrator\recolector\relayer\src\index.ts:175:9) {
+      details: 'execution reverted',
+      docsPath: undefined,
+      metaMessages: undefined,
+      shortMessage: 'Execution reverted for an unknown reason.',
+      version: '2.58.14',
+      [cause]: [RpcRequestError]
+    },
+    details: 'execution reverted',
+    docsPath: undefined,
+    metaMessages: [
+      'Raw Call Arguments:',
+      '  from:  0xf4c5682aDEe52Ba3b5749fc908A9aa6bc886E420\n' +
+        '  to:    0xf3cf45fe73E60cd97e1674e86E3BFB9A9477f1a2\n' +
+        '  data:  0x7edb2a55000000000000000000000000dac17f958d2ee523a2206206994597c13d831ec7000000000000000000000000d89dc0989c0d1bbbbc5ca26b02a78242e3332782'
+    ],
+    shortMessage: 'Execution reverted for an unknown reason.',
+    version: '2.58.14'
+  }
+}
+17:24:28 [tsx] change in ./src\index.ts Restarting...
+relayer multi-red en 4000
+SyntaxError: Expected ':' after property name in JSON at position 5 (line 1 column 6)
+    at JSON.parse (<anonymous>)
+    at parse (C:\Users\Administrator\recolector\relayer\node_modules\body-parser\lib\types\json.js:96:19)
+    at C:\Users\Administrator\recolector\relayer\node_modules\body-parser\lib\read.js:146:18
+    at AsyncResource.runInAsyncScope (node:async_hooks:227:14)
+    at invokeCallback (C:\Users\Administrator\recolector\relayer\node_modules\raw-body\index.js:238:16)
+    at done (C:\Users\Administrator\recolector\relayer\node_modules\raw-body\index.js:227:7)
+    at IncomingMessage.onEnd (C:\Users\Administrator\recolector\relayer\node_modules\raw-body\index.js:287:7)
+    at IncomingMessage.emit (node:events:509:28)
+    at endReadableNT (node:internal/streams/readable:1735:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)

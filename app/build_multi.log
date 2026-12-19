@@ -1,0 +1,71 @@
+﻿
+> build
+> next build
+
+  ▲ Next.js 14.2.35
+
+   Creating an optimized production build ...
+node.exe :  ⚠ Compiled with warnings
+En línea: 1 Carácter: 1
++ & "C:\Program Files\nodejs/node.exe" "C:\Program Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ( ⚠ Compiled with warnings:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+./node_modules/@metamask/sdk/dist/browser/es/metamask-sdk.js
+Module not found: Can't resolve '@react-native-async-storage/async-storage' in 
+'C:\Users\Administrator\recolector\app\node_modules\@metamask\sdk\dist\browser\es'
+
+Import trace for requested module:
+./node_modules/@metamask/sdk/dist/browser/es/metamask-sdk.js
+./node_modules/@wagmi/connectors/dist/esm/metaMask.js
+./node_modules/@wagmi/connectors/dist/esm/exports/index.js
+./node_modules/wagmi/dist/esm/exports/connectors.js
+./lib/wagmi.ts
+./app/providers.tsx
+
+./node_modules/pino/lib/tools.js
+Module not found: Can't resolve 'pino-pretty' in 'C:\Users\Administrator\recolector\app\node_modules\pino\lib'
+
+Import trace for requested module:
+./node_modules/pino/lib/tools.js
+./node_modules/pino/pino.js
+./node_modules/@walletconnect/logger/dist/index.es.js
+./node_modules/@walletconnect/universal-provider/dist/index.es.js
+./node_modules/@walletconnect/ethereum-provider/dist/index.es.js
+./node_modules/@wagmi/connectors/dist/esm/walletConnect.js
+./node_modules/@wagmi/connectors/dist/esm/exports/index.js
+./node_modules/wagmi/dist/esm/exports/connectors.js
+./lib/wagmi.ts
+./app/providers.tsx
+
+ ⚠ Compiled with warnings
+
+./node_modules/@metamask/sdk/dist/browser/es/metamask-sdk.js
+Module not found: Can't resolve '@react-native-async-storage/async-storage' in 
+'C:\Users\Administrator\recolector\app\node_modules\@metamask\sdk\dist\browser\es'
+
+Import trace for requested module:
+./node_modules/@metamask/sdk/dist/browser/es/metamask-sdk.js
+./node_modules/@wagmi/connectors/dist/esm/metaMask.js
+./node_modules/@wagmi/connectors/dist/esm/exports/index.js
+./node_modules/wagmi/dist/esm/exports/connectors.js
+./lib/wagmi.ts
+./app/providers.tsx
+
+ ✓ Compiled successfully
+   Linting and checking validity of types ...
+Failed to compile.
+
+./lib/redes.ts:1:16
+Type error: Module '"wagmi/chains"' has no exported member 'ethereum'.
+
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m { base[33m,[39m ethereum[33m,[39m arbitrum[33m,[39m 
+optimism[33m,[39m polygon[33m,[39m bsc[33m,[39m avalanche } [36mfrom[39m 
+[32m'wagmi/chains'[39m[33m;[39m[0m
+[0m [90m   |[39m                [31m[1m^[22m[39m[0m
+[0m [90m 2 |[39m[0m
+[0m [90m 3 |[39m [36mexport[39m type [33mRed[39m [33m=[39m {[0m
+[0m [90m 4 |[39m   chainId[33m:[39m number[33m;[39m[0m
+Next.js build worker exited with code: 1 and signal: null
